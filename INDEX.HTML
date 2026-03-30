@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Portfolio - Conde Ahiba</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+}
+
+/* HEADER */
+header {
+    /* Dégradé + image */
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(128,0,128,0.5)),
+                url(IMAGE) no-repeat center center;
+    background-size: cover;
+
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    animation: fadeIn 2s ease-in;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Animation du texte */
+header h1, header p {
+    animation: slideDown 1.5s ease-out forwards;
+    opacity: 0;
+}
+
+header h1 {
+    font-size: 45px;
+    margin: 0;
+    animation-delay: 0.3s;
+}
+
+header p {
+    font-size: 20px;
+    margin-top: 15px;
+    animation-delay: 0.8s;
+}
+
+/* Animation bouton */
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 28px;
+    background: white;
+    color: purple;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.4s;
+    opacity: 0;
+    animation: fadeIn 2s forwards;
+    animation-delay: 1.3s;
+}
+
+.btn:hover {
+    background: purple;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* Keyframes */
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+/* BOUTON */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: white;
+    color: purple;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: purple;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* SECTIONS */
+section {
+    margin: 30px;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: slideUp 1s forwards;
+}
+
+section:nth-child(2) { animation-delay: 0.5s; }
+section:nth-child(3) { animation-delay: 1s; }
+section:nth-child(4) { animation-delay: 1.5s; }
+section:nth-child(5) { animation-delay: 2s; }
+
+h2 {
+    color: purple;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* PROJETS */
+.project {
+    margin-top: 15px;
+    padding: 15px;
+    border-left: 4px solid purple;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+    color: white;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>CONDE AHIBA</h1>
+    <p>Étudiante en licence 3 communication numerique</p>
+    
+    <!-- BOUTON VOIR MES PROJETS -->
+    <a href="#projets" class="btn">Voir mes projets</a>
+</header>
+
+<section>
+    <h2>À propos</h2>
+    <p>
+       Passionné par l’infographie et le web, je suis Conde Ahiba, étudiant en communication numérique, toujours prêt à donner vie aux idées par le design.
+</section>
+
+<section>
+    <h2>Compétences</h2>
+    <ul>
+        <LI>Infographe</LI>
+        <li>Developpeur web</li>
+        <li>Marketing</li>
+        <li>Vente</li>
+        <li>Relation client</li>
+    </ul>
+</section>
+
+<!-- SECTION PROJETS -->
+<section id="projets">
+    <h2>Mes projets</h2>
+
+    <!-- PROJET SITE WEB -->
+    <div class="project">
+        <h3>🌐 Site web d’entreprise</h3>
+        <p>Création d’un site pour présenter une entreprise et vendre ses produits.</p>
+        
+        <!-- Lien vers ton site -->
+        <a href="LIEN_DE_TON_SITE" target="_blank" class="btn">
+            Voir le site
+        </a>
+    </div>
+
+    <!-- POWERPOINT 1 -->
+    <div class="project">
+        <h3> traveaux de classe</h3>
+        <p>charte graphique EBENE CHOCO.</p>
+
+        <!-- Lien vers ton PowerPoint -->
+        <a href="DOCUMENT EBENE/charte graphique EBENE.pdf" target="_blank" class="btn">
+            Voir la présentation
+        </a>
+    </div>
+
+    <!-- POWERPOINT 2 -->
+    <div class="project">
+        <h3>traveaux de classe</h3>
+        <p>CHarte graphique BIYAK.</p>
+
+        <a href="DOCUMENT EBENE/CHARTE GRAPHIQUE BIYAK.pdf" target="_blank" class="btn">
+            Voir la présentation
+        </a>
+    </div>
+         <!-- POWERPOINT 3 -->
+    <div class="project">
+        <h3> Traveau de classe/realisation d'un catalogue</h3>
+        <p>MON CATALOGUE.</p>
+
+        <a href="DOCUMENT EBENE/CATALOGUE.pdf" target="_blank" class="btn">
+            Voir la présentation
+        </a>
+    </div>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>Email : condeahiba@gmail.com</p>
+    <p>Contact : 07 10 70 81 05 </p>
+</section>
+
+<footer>
+    <p>© 2026 -Port folio Conde Ahiba</p>
+</footer>
+
+</body>
+</html>
